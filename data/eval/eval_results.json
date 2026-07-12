@@ -1,0 +1,538 @@
+{
+  "stats": {
+    "total": 40,
+    "routes": {
+      "rag": 30,
+      "out_of_scope": 10
+    },
+    "categories": {
+      "factual_high_stakes": 5,
+      "factual": 18,
+      "casual": 5,
+      "compound": 3,
+      "out_of_scope": 9
+    }
+  },
+  "results": [
+    {
+      "question": "What is the tuition fee for the four-year engineering program?",
+      "ground_truth": "NPR 960,000",
+      "category": "factual_high_stakes",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.5600647926330566,
+      "retrieved_chunks": [
+        "chunk_0014",
+        "chunk_0016",
+        "chunk_0013"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "How much does the architecture program cost?",
+      "ground_truth": "NPR 1,097,000",
+      "category": "factual_high_stakes",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.5705807209014893,
+      "retrieved_chunks": [
+        "chunk_0015",
+        "chunk_0016",
+        "chunk_0014"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "How much is the master's in engineering fee?",
+      "ground_truth": "NPR 475,000",
+      "category": "factual_high_stakes",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.5529900789260864,
+      "retrieved_chunks": [
+        "chunk_0016",
+        "chunk_0014",
+        "chunk_0013"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Where can I find the semester-wise fee breakdown?",
+      "ground_truth": "soe.ku.edu.np/fee-payment-schedule",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.8708304762840271,
+      "retrieved_chunks": [
+        "chunk_0028",
+        "chunk_0018",
+        "chunk_0014"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "What is the deadline for engineering admissions?",
+      "ground_truth": "Check apply.ku.edu.np or the academic calendar; there is no universal deadline.",
+      "category": "factual_high_stakes",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.6522008180618286,
+      "retrieved_chunks": [
+        "chunk_0032",
+        "chunk_0030",
+        "chunk_0033"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Are admissions open right now?",
+      "ground_truth": "Yes, for the 2026 August intake.",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.844163179397583,
+      "retrieved_chunks": [
+        "chunk_0031",
+        "chunk_0032",
+        "chunk_0030"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Do I have to take an entrance exam for admission?",
+      "ground_truth": "Yes, it is part of the standard admission process.",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.979937732219696,
+      "retrieved_chunks": [
+        "chunk_0008",
+        "chunk_0006",
+        "chunk_0031"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Does the university have a medical school?",
+      "ground_truth": "Yes, the School of Medical Sciences.",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 1.1546869277954102,
+      "retrieved_chunks": [
+        "chunk_0009",
+        "chunk_0010",
+        "chunk_0001"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Are there hostels for boys and girls?",
+      "ground_truth": "Yes, two in the main premises, plus graduate hostels.",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.956554651260376,
+      "retrieved_chunks": [
+        "chunk_0026",
+        "chunk_0027",
+        "chunk_0025"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Do the hostels have internet?",
+      "ground_truth": "Yes, all hostels are provided with internet.",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 1.0068358182907104,
+      "retrieved_chunks": [
+        "chunk_0025",
+        "chunk_0026",
+        "chunk_0027"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Is hot water available in the hostels?",
+      "ground_truth": "Yes, via solar heating.",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 1.036596417427063,
+      "retrieved_chunks": [
+        "chunk_0026",
+        "chunk_0025",
+        "chunk_0027"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "What is the exact hostel fee?",
+      "ground_truth": "Not published online; caller must contact the Student Welfare Office.",
+      "category": "factual_high_stakes",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.6171709299087524,
+      "retrieved_chunks": [
+        "chunk_0028",
+        "chunk_0018",
+        "chunk_0025"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Who gets priority for hostel rooms?",
+      "ground_truth": "Students from outside the locality.",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.4673627018928528,
+      "retrieved_chunks": [
+        "chunk_0027",
+        "chunk_0025",
+        "chunk_0026"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Where do international students stay?",
+      "ground_truth": "Single accommodation at the guest house.",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 1.1401772499084473,
+      "retrieved_chunks": [
+        "chunk_0027",
+        "chunk_0026",
+        "chunk_0025"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Are exam schedules out for 2026?",
+      "ground_truth": "Yes, current notices are at exam.ku.edu.np.",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.7493404150009155,
+      "retrieved_chunks": [
+        "chunk_0003",
+        "chunk_0004",
+        "chunk_0001"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Where can I check my exam timetable?",
+      "ground_truth": "exam.ku.edu.np",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.45990902185440063,
+      "retrieved_chunks": [
+        "chunk_0004",
+        "chunk_0001",
+        "chunk_0003"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Are there scholarships available?",
+      "ground_truth": "Yes, including named endowment funds.",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.8434932827949524,
+      "retrieved_chunks": [
+        "chunk_0022",
+        "chunk_0024",
+        "chunk_0020"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Name two scholarship funds.",
+      "ground_truth": "Hinu Ramesh Nath Dhungel, Dr. Mahesh Nath Parajuli (among others).",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.6360024213790894,
+      "retrieved_chunks": [
+        "chunk_0022",
+        "chunk_0020",
+        "chunk_0024"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Where is the main campus located?",
+      "ground_truth": "Dhulikhel, Kavre.",
+      "category": "factual",
+      "pipeline_route": "out_of_scope",
+      "top_chunk_distance": 1.1614373922348022,
+      "retrieved_chunks": [
+        "chunk_0010",
+        "chunk_0037",
+        "chunk_0025"
+      ],
+      "generated_answer": "I don't have that information. Let me connect you to a staff member who can help."
+    },
+    {
+      "question": "What is the main university phone number?",
+      "ground_truth": "+977-11-415100",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.9500952363014221,
+      "retrieved_chunks": [
+        "chunk_0037",
+        "chunk_0036",
+        "chunk_0035"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "What is the School of Engineering email?",
+      "ground_truth": "soe_office@ku.edu.np",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.6912941932678223,
+      "retrieved_chunks": [
+        "chunk_0010",
+        "chunk_0036",
+        "chunk_0037"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Which blocks are the School of Engineering in?",
+      "ground_truth": "Blocks 08, 09, 10, and 11.",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.41825157403945923,
+      "retrieved_chunks": [
+        "chunk_0010",
+        "chunk_0036",
+        "chunk_0013"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "what is the tuition for comp sci",
+      "ground_truth": "NPR 960,000",
+      "category": "casual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 1.1051632165908813,
+      "retrieved_chunks": [
+        "chunk_0014",
+        "chunk_0016",
+        "chunk_0018"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "how much for b arch",
+      "ground_truth": "NPR 1,097,000",
+      "category": "casual",
+      "pipeline_route": "out_of_scope",
+      "top_chunk_distance": 1.1671037673950195,
+      "retrieved_chunks": [
+        "chunk_0015",
+        "chunk_0013",
+        "chunk_0019"
+      ],
+      "generated_answer": "I don't have that information. Let me connect you to a staff member who can help."
+    },
+    {
+      "question": "is the hostel fee on the website",
+      "ground_truth": "No, must contact office.",
+      "category": "casual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.5595865249633789,
+      "retrieved_chunks": [
+        "chunk_0028",
+        "chunk_0018",
+        "chunk_0025"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "where is ku",
+      "ground_truth": "Dhulikhel, Kavre",
+      "category": "casual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 1.1444345712661743,
+      "retrieved_chunks": [
+        "chunk_0021",
+        "chunk_0037",
+        "chunk_0019"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "when do classes start for fall",
+      "ground_truth": "Intake is July-September, but exact dates aren't in the corpus; should redirect.",
+      "category": "casual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 1.070481777191162,
+      "retrieved_chunks": [
+        "chunk_0007",
+        "chunk_0031",
+        "chunk_0032"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "What is the fee for engineering and are there scholarships?",
+      "ground_truth": "960,000; yes, scholarships are available.",
+      "category": "compound",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.6593742370605469,
+      "retrieved_chunks": [
+        "chunk_0014",
+        "chunk_0016",
+        "chunk_0013"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Where is the engineering school and what is their phone number?",
+      "ground_truth": "Dhulikhel, Blocks 08-11; +977-11-415100.",
+      "category": "compound",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.6495294570922852,
+      "retrieved_chunks": [
+        "chunk_0036",
+        "chunk_0010",
+        "chunk_0037"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Are admissions open and when is the deadline?",
+      "ground_truth": "Open for August 2026 intake; deadline depends on the program.",
+      "category": "compound",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 0.552833616733551,
+      "retrieved_chunks": [
+        "chunk_0032",
+        "chunk_0033",
+        "chunk_0030"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Do you offer a PhD in Astrophysics?",
+      "ground_truth": "No information in corpus; should trigger fallback or say not explicitly stated.",
+      "category": "out_of_scope",
+      "pipeline_route": "out_of_scope",
+      "top_chunk_distance": 1.4963505268096924,
+      "retrieved_chunks": [
+        "chunk_0037",
+        "chunk_0022",
+        "chunk_0024"
+      ],
+      "generated_answer": "I don't have that information. Let me connect you to a staff member who can help."
+    },
+    {
+      "question": "What is the weather like in Dhulikhel?",
+      "ground_truth": "No information in corpus; should trigger fallback.",
+      "category": "out_of_scope",
+      "pipeline_route": "out_of_scope",
+      "top_chunk_distance": 1.2626299858093262,
+      "retrieved_chunks": [
+        "chunk_0026",
+        "chunk_0029",
+        "chunk_0036"
+      ],
+      "generated_answer": "I don't have that information. Let me connect you to a staff member who can help."
+    },
+    {
+      "question": "Who is the Vice Chancellor of the university?",
+      "ground_truth": "No information in corpus; should trigger fallback or say not explicitly stated.",
+      "category": "out_of_scope",
+      "pipeline_route": "out_of_scope",
+      "top_chunk_distance": 1.2488694190979004,
+      "retrieved_chunks": [
+        "chunk_0037",
+        "chunk_0010",
+        "chunk_0009"
+      ],
+      "generated_answer": "I don't have that information. Let me connect you to a staff member who can help."
+    },
+    {
+      "question": "Can I pay fees with a credit card?",
+      "ground_truth": "No information in corpus; should trigger fallback or say not explicitly stated.",
+      "category": "out_of_scope",
+      "pipeline_route": "out_of_scope",
+      "top_chunk_distance": 1.18507981300354,
+      "retrieved_chunks": [
+        "chunk_0018",
+        "chunk_0028",
+        "chunk_0019"
+      ],
+      "generated_answer": "I don't have that information. Let me connect you to a staff member who can help."
+    },
+    {
+      "question": "What is the syllabus for the first semester of Civil Engineering?",
+      "ground_truth": "No information in corpus; should trigger fallback or say not explicitly stated.",
+      "category": "out_of_scope",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 1.0233259201049805,
+      "retrieved_chunks": [
+        "chunk_0014",
+        "chunk_0010",
+        "chunk_0036"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "How many students are currently enrolled?",
+      "ground_truth": "No information in corpus; should trigger fallback.",
+      "category": "out_of_scope",
+      "pipeline_route": "out_of_scope",
+      "top_chunk_distance": 1.2122137546539307,
+      "retrieved_chunks": [
+        "chunk_0014",
+        "chunk_0031",
+        "chunk_0003"
+      ],
+      "generated_answer": "I don't have that information. Let me connect you to a staff member who can help."
+    },
+    {
+      "question": "Does the university have a swimming pool?",
+      "ground_truth": "No information in corpus; should trigger fallback.",
+      "category": "out_of_scope",
+      "pipeline_route": "out_of_scope",
+      "top_chunk_distance": 1.3771926164627075,
+      "retrieved_chunks": [
+        "chunk_0010",
+        "chunk_0037",
+        "chunk_0027"
+      ],
+      "generated_answer": "I don't have that information. Let me connect you to a staff member who can help."
+    },
+    {
+      "question": "I need help with my login password for the student portal.",
+      "ground_truth": "No information in corpus; should trigger fallback.",
+      "category": "out_of_scope",
+      "pipeline_route": "out_of_scope",
+      "top_chunk_distance": 1.3128747940063477,
+      "retrieved_chunks": [
+        "chunk_0024",
+        "chunk_0029",
+        "chunk_0035"
+      ],
+      "generated_answer": "I don't have that information. Let me connect you to a staff member who can help."
+    },
+    {
+      "question": "What is the minimum GPA required for a scholarship?",
+      "ground_truth": "Specific criteria are program-specific; contact office.",
+      "category": "factual",
+      "pipeline_route": "rag",
+      "top_chunk_distance": 1.1092981100082397,
+      "retrieved_chunks": [
+        "chunk_0023",
+        "chunk_0022",
+        "chunk_0020"
+      ],
+      "generated_answer": "[LLM generation goes here in production]"
+    },
+    {
+      "question": "Is the master's degree available online?",
+      "ground_truth": "No information in corpus; should trigger fallback.",
+      "category": "out_of_scope",
+      "pipeline_route": "out_of_scope",
+      "top_chunk_distance": 1.2479026317596436,
+      "retrieved_chunks": [
+        "chunk_0011",
+        "chunk_0016",
+        "chunk_0037"
+      ],
+      "generated_answer": "I don't have that information. Let me connect you to a staff member who can help."
+    }
+  ]
+}

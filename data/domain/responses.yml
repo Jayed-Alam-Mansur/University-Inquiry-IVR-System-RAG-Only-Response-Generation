@@ -1,0 +1,94 @@
+responses:
+
+  # ─────────────────────────────────────────────
+  # GROUP A — GREETING (3 variants)
+  # ─────────────────────────────────────────────
+  utter_greeting:
+    - text: "Hello and welcome to the Kathmandu University information line. I can help you with hostel fees, admissions, exam schedules, scholarships, and department contacts. How can I help you today?"
+    - text: "Hi, you have reached the Kathmandu University automated helpline. I can answer questions about admissions, hostel fees, exam dates, scholarships, and general fee information. What would you like to know?"
+    - text: "Welcome to Kathmandu University. I am here to help with information on admissions, hostel accommodation, exam schedules, scholarships, and department contacts. Please go ahead and ask your question."
+
+  # ─────────────────────────────────────────────
+  # GROUP A — GOODBYE (3 variants)
+  # ─────────────────────────────────────────────
+  utter_goodbye:
+    - text: "Thank you for calling Kathmandu University. Have a great day and good luck with your studies."
+    - text: "It was great speaking with you. Thank you for calling, and all the best from Kathmandu University."
+    - text: "Thanks for reaching out to Kathmandu University. Take care, and feel free to call again if you need anything."
+
+  # ─────────────────────────────────────────────
+  # GROUP A — FALLBACK OUT OF SCOPE (3 variants)
+  # ─────────────────────────────────────────────
+  utter_fallback_out_of_scope:
+    - text: "I am sorry, that is not something I can help with. This line is set up for questions about hostel fees, admissions, exam schedules, scholarships, and department contacts. If you would like, I can transfer you to a staff member who may be able to assist you further."
+    - text: "That question is outside what I am able to answer. I can only help with KU admissions, hostel accommodation, exam schedules, scholarships, and department contact information. Would you like me to connect you with a staff member instead?"
+    - text: "I am afraid I do not have information on that. My scope is limited to KU hostel fees, admissions, exam timetables, scholarships, and office contacts. I can transfer you to a real person if that would be more helpful."
+
+  # ─────────────────────────────────────────────
+  # GROUP A — HUMAN HANDOFF REQUEST (3 variants)
+  # ─────────────────────────────────────────────
+  utter_human_handoff_request:
+    - text: "Of course. I am routing your call to a staff member right now. Please hold for a moment and someone will be with you shortly."
+    - text: "Sure, let me connect you with a member of staff. Please stay on the line while your call is being transferred."
+    - text: "No problem at all. I am transferring you now. There may be a brief wait depending on availability, so please hold the line."
+
+  # ─────────────────────────────────────────────
+  # GROUP B — HOSTEL FEE INQUIRY (2 variants)
+  # ─────────────────────────────────────────────
+  utter_repeat_request:
+    - text: "Of course. I will repeat my last message."
+    - text: "Sure, I will say that again."
+    - text: "No problem. Let me repeat the previous answer."
+
+  utter_hostel_fee_inquiry:
+    - text: "Happy to help with that. Here is the current hostel fee information: {kb_answer} Is there anything else I can help you with?"
+    - text: "Sure. Regarding hostel accommodation charges at KU: {kb_answer} Is there anything else you would like to know?"
+
+  # ─────────────────────────────────────────────
+  # GROUP B — HOSTEL AVAILABILITY (2 variants)
+  # ─────────────────────────────────────────────
+  utter_hostel_availability:
+    - text: "Let me share what I have on hostel availability. {kb_answer} Is there anything else I can help you with?"
+    - text: "Here is the latest information on hostel room availability at Kathmandu University. {kb_answer} Can I help you with anything else?"
+
+  # ─────────────────────────────────────────────
+  # GROUP B — ADMISSION PROCESS (2 variants)
+  # ─────────────────────────────────────────────
+  utter_admission_process:
+    - text: "Great question. Here is how the admission process at KU works. {kb_answer} Is there anything else I can assist you with?"
+    - text: "I can walk you through that. Here are the steps for applying to Kathmandu University. {kb_answer} Is there anything else you would like help with?"
+
+  # ─────────────────────────────────────────────
+  # GROUP B — ADMISSION DEADLINE (2 variants)
+  # ─────────────────────────────────────────────
+  utter_admission_deadline:
+    - text: "Sure, here are the important admission dates you need to know. {kb_answer} Is there anything else I can help you with?"
+    - text: "Let me give you the current admission deadline information. {kb_answer} Can I help you with anything else today?"
+
+  # ─────────────────────────────────────────────
+  # GROUP B — SCHOLARSHIP INQUIRY (2 variants)
+  # ─────────────────────────────────────────────
+  utter_scholarship_inquiry:
+    - text: "Here is an overview of the scholarship options available at Kathmandu University. {kb_answer} Is there anything else I can help you with?"
+    - text: "Good question. Let me share what I have on KU scholarships and financial assistance. {kb_answer} Is there anything else you would like to know?"
+
+  # ─────────────────────────────────────────────
+  # GROUP B — EXAM SCHEDULE (2 variants)
+  # ─────────────────────────────────────────────
+  utter_exam_schedule:
+    - text: "Here is the exam schedule information I have for you. {kb_answer} Is there anything else I can help you with?"
+    - text: "Sure. Here are the current details on the upcoming examination timetable. {kb_answer} Can I help you with anything else?"
+
+  # ─────────────────────────────────────────────
+  # GROUP B — CONTACT DEPARTMENT (2 variants)
+  # ─────────────────────────────────────────────
+  utter_contact_department:
+    - text: "Here are the contact details for the relevant office. {kb_answer} Is there anything else I can help you with?"
+    - text: "Sure, let me give you that contact information. {kb_answer} Is there anything else you need today?"
+
+  # ─────────────────────────────────────────────
+  # GROUP B — GENERAL FEE STRUCTURE (2 variants)
+  # ─────────────────────────────────────────────
+  utter_general_fee_structure:
+    - text: "Here is an overview of the fee structure at Kathmandu University. {kb_answer} Is there anything else I can help you with?"
+    - text: "Sure. Let me share the general tuition and program fee information for KU. {kb_answer} Can I help you with anything else today?"

@@ -1,0 +1,8 @@
+data/scraped_kb_data.json
+~$*
+venv/
+ku_ivr_scrape/venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/

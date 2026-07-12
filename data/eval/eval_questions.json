@@ -1,0 +1,202 @@
+[
+  {
+    "question": "What is the tuition fee for the four-year engineering program?",
+    "ground_truth": "NPR 960,000",
+    "category": "factual_high_stakes"
+  },
+  {
+    "question": "How much does the architecture program cost?",
+    "ground_truth": "NPR 1,097,000",
+    "category": "factual_high_stakes"
+  },
+  {
+    "question": "How much is the master's in engineering fee?",
+    "ground_truth": "NPR 475,000",
+    "category": "factual_high_stakes"
+  },
+  {
+    "question": "Where can I find the semester-wise fee breakdown?",
+    "ground_truth": "soe.ku.edu.np/fee-payment-schedule",
+    "category": "factual"
+  },
+  {
+    "question": "What is the deadline for engineering admissions?",
+    "ground_truth": "Check apply.ku.edu.np or the academic calendar; there is no universal deadline.",
+    "category": "factual_high_stakes"
+  },
+  {
+    "question": "Are admissions open right now?",
+    "ground_truth": "Yes, for the 2026 August intake.",
+    "category": "factual"
+  },
+  {
+    "question": "Do I have to take an entrance exam for admission?",
+    "ground_truth": "Yes, it is part of the standard admission process.",
+    "category": "factual"
+  },
+  {
+    "question": "Does the university have a medical school?",
+    "ground_truth": "Yes, the School of Medical Sciences.",
+    "category": "factual"
+  },
+  {
+    "question": "Are there hostels for boys and girls?",
+    "ground_truth": "Yes, two in the main premises, plus graduate hostels.",
+    "category": "factual"
+  },
+  {
+    "question": "Do the hostels have internet?",
+    "ground_truth": "Yes, all hostels are provided with internet.",
+    "category": "factual"
+  },
+  {
+    "question": "Is hot water available in the hostels?",
+    "ground_truth": "Yes, via solar heating.",
+    "category": "factual"
+  },
+  {
+    "question": "What is the exact hostel fee?",
+    "ground_truth": "Not published online; caller must contact the Student Welfare Office.",
+    "category": "factual_high_stakes"
+  },
+  {
+    "question": "Who gets priority for hostel rooms?",
+    "ground_truth": "Students from outside the locality.",
+    "category": "factual"
+  },
+  {
+    "question": "Where do international students stay?",
+    "ground_truth": "Single accommodation at the guest house.",
+    "category": "factual"
+  },
+  {
+    "question": "Are exam schedules out for 2026?",
+    "ground_truth": "Yes, current notices are at exam.ku.edu.np.",
+    "category": "factual"
+  },
+  {
+    "question": "Where can I check my exam timetable?",
+    "ground_truth": "exam.ku.edu.np",
+    "category": "factual"
+  },
+  {
+    "question": "Are there scholarships available?",
+    "ground_truth": "Yes, including named endowment funds.",
+    "category": "factual"
+  },
+  {
+    "question": "Name two scholarship funds.",
+    "ground_truth": "Hinu Ramesh Nath Dhungel, Dr. Mahesh Nath Parajuli (among others).",
+    "category": "factual"
+  },
+  {
+    "question": "Where is the main campus located?",
+    "ground_truth": "Dhulikhel, Kavre.",
+    "category": "factual"
+  },
+  {
+    "question": "What is the main university phone number?",
+    "ground_truth": "+977-11-415100",
+    "category": "factual"
+  },
+  {
+    "question": "What is the School of Engineering email?",
+    "ground_truth": "soe_office@ku.edu.np",
+    "category": "factual"
+  },
+  {
+    "question": "Which blocks are the School of Engineering in?",
+    "ground_truth": "Blocks 08, 09, 10, and 11.",
+    "category": "factual"
+  },
+  {
+    "question": "what is the tuition for comp sci",
+    "ground_truth": "NPR 960,000",
+    "category": "casual"
+  },
+  {
+    "question": "how much for b arch",
+    "ground_truth": "NPR 1,097,000",
+    "category": "casual"
+  },
+  {
+    "question": "is the hostel fee on the website",
+    "ground_truth": "No, must contact office.",
+    "category": "casual"
+  },
+  {
+    "question": "where is ku",
+    "ground_truth": "Dhulikhel, Kavre",
+    "category": "casual"
+  },
+  {
+    "question": "when do classes start for fall",
+    "ground_truth": "Intake is July-September, but exact dates aren't in the corpus; should redirect.",
+    "category": "casual"
+  },
+  {
+    "question": "What is the fee for engineering and are there scholarships?",
+    "ground_truth": "960,000; yes, scholarships are available.",
+    "category": "compound"
+  },
+  {
+    "question": "Where is the engineering school and what is their phone number?",
+    "ground_truth": "Dhulikhel, Blocks 08-11; +977-11-415100.",
+    "category": "compound"
+  },
+  {
+    "question": "Are admissions open and when is the deadline?",
+    "ground_truth": "Open for August 2026 intake; deadline depends on the program.",
+    "category": "compound"
+  },
+  {
+    "question": "Do you offer a PhD in Astrophysics?",
+    "ground_truth": "No information in corpus; should trigger fallback or say not explicitly stated.",
+    "category": "out_of_scope"
+  },
+  {
+    "question": "What is the weather like in Dhulikhel?",
+    "ground_truth": "No information in corpus; should trigger fallback.",
+    "category": "out_of_scope"
+  },
+  {
+    "question": "Who is the Vice Chancellor of the university?",
+    "ground_truth": "No information in corpus; should trigger fallback or say not explicitly stated.",
+    "category": "out_of_scope"
+  },
+  {
+    "question": "Can I pay fees with a credit card?",
+    "ground_truth": "No information in corpus; should trigger fallback or say not explicitly stated.",
+    "category": "out_of_scope"
+  },
+  {
+    "question": "What is the syllabus for the first semester of Civil Engineering?",
+    "ground_truth": "No information in corpus; should trigger fallback or say not explicitly stated.",
+    "category": "out_of_scope"
+  },
+  {
+    "question": "How many students are currently enrolled?",
+    "ground_truth": "No information in corpus; should trigger fallback.",
+    "category": "out_of_scope"
+  },
+  {
+    "question": "Does the university have a swimming pool?",
+    "ground_truth": "No information in corpus; should trigger fallback.",
+    "category": "out_of_scope"
+  },
+  {
+    "question": "I need help with my login password for the student portal.",
+    "ground_truth": "No information in corpus; should trigger fallback.",
+    "category": "out_of_scope"
+  },
+  {
+    "question": "What is the minimum GPA required for a scholarship?",
+    "ground_truth": "Specific criteria are program-specific; contact office.",
+    "category": "factual"
+  },
+  {
+    "question": "Is the master's degree available online?",
+    "ground_truth": "No information in corpus; should trigger fallback.",
+    "category": "out_of_scope"
+  }
+]

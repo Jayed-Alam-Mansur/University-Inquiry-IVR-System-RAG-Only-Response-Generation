@@ -1,0 +1,156 @@
+[
+  {
+    "intent": "hostel_fee_inquiry",
+    "answer": "Kathmandu University provides student hostel accommodation, but the official hostel page does not publish exact hostel fee amounts. For room rent, mess charges, or updated hostel fee details, the caller should contact Student Welfare or the hostel office directly at plus nine seven seven, eleven, four one five one zero zero.",
+    "last_updated": "2026-07-12",
+    "source_department": "Student Welfare Office / Hostel Office",
+    "source_urls": [
+      "https://ku.edu.np/student-hostels"
+    ],
+    "related_intents": [
+      "hostel_availability",
+      "general_fee_structure",
+      "contact_department"
+    ],
+    "verified": false,
+    "verification_note": "Hostel existence and facilities confirmed from scraped KU hostel page (89 filtered blocks, 49% boilerplate). Exact fee amounts not published online — requires office confirmation."
+  },
+  {
+    "intent": "hostel_availability",
+    "answer": "Kathmandu University has several student hostels in Dhulikhel. There are two hostels in the main premises — one for boys and one for girls — plus graduate hostels for both. Each hostel is secured by guards and provides internet facility, hot water, and furnished rooms. Priority is given to students from outside the locality. International students are provided single accommodation at the guest house within the university premises. For current room availability, please contact Student Welfare or the hostel office.",
+    "last_updated": "2026-07-12",
+    "source_department": "Student Welfare Office / Hostel Office",
+    "source_urls": [
+      "https://ku.edu.np/student-hostels"
+    ],
+    "related_intents": [
+      "hostel_fee_inquiry",
+      "contact_department"
+    ],
+    "verified": true,
+    "verification_note": "Hostel types, facilities (guards, internet, hot water, furnished rooms), priority policy, and international student accommodation all confirmed from scraped KU hostel page. Live room availability is time-sensitive."
+  },
+  {
+    "intent": "admission_process",
+    "answer": "Admission is currently open for the 2026 August intake at Kathmandu University. Applicants should visit the official admission portal at apply dot KU dot edu dot NP, select their school — such as School of Engineering, School of Science, School of Arts, School of Law, School of Management, or School of Education — and follow the program-specific instructions. The School of Engineering offers programs through departments including Computer Science, Electrical and Electronics, Mechanical, Civil, Chemical Science, and Geomatics Engineering. Collaborative programs and credit transfer options are also available.",
+    "last_updated": "2026-07-12",
+    "source_department": "Admissions Office",
+    "source_urls": [
+      "https://ku.edu.np/admission",
+      "https://soe.ku.edu.np/admission",
+      "https://apply.ku.edu.np/"
+    ],
+    "related_intents": [
+      "admission_deadline",
+      "general_fee_structure",
+      "scholarship_inquiry"
+    ],
+    "verified": true,
+    "verification_note": "Admission-open status, school list, and SOE department names confirmed from scraped ku.edu.np/admission (99 filtered blocks) and soe.ku.edu.np/admission (6 filtered blocks). Application portal URL confirmed."
+  },
+  {
+    "intent": "admission_deadline",
+    "answer": "Kathmandu University admission is currently open for the 2026 August intake. However, the exact closing deadline differs by program and school. Applicants should check the official admission portal or the academic calendar at soe dot KU dot edu dot NP for their specific program's deadline. For urgent deadline queries, please contact the Admissions Office directly.",
+    "last_updated": "2026-07-12",
+    "source_department": "Admissions Office",
+    "source_urls": [
+      "https://ku.edu.np/admission",
+      "https://soe.ku.edu.np/admission",
+      "https://soe.ku.edu.np/academic-calendar"
+    ],
+    "related_intents": [
+      "admission_process",
+      "contact_department"
+    ],
+    "verified": false,
+    "verification_note": "Admission-open status verified. Academic calendar page scraped (8 filtered blocks, 72% boilerplate) but did not contain a single universal deadline. Per-program deadlines require portal or office confirmation."
+  },
+  {
+    "intent": "scholarship_inquiry",
+    "answer": "Kathmandu University provides various scholarships to meritorious and needy students to promote quality education for leadership. Several financial support schemes are available, including named endowment funds such as the Hinu Ramesh Nath Dhungel Scholarship Fund, the Doctor Mahesh Nath Parajuli Scholarship Fund, the Doctor Bipin Adhikari Scholarship Fund, and the Judda Bahadur Scholarship Fund, among others. Scholarship details, eligibility criteria, and deadlines are usually program-specific. Applicants should check the Scholarships and Aid page at KU dot edu dot NP or contact the Admissions or Student Welfare office.",
+    "last_updated": "2026-07-12",
+    "source_department": "Admissions Office / Student Welfare Office",
+    "source_urls": [
+      "https://ku.edu.np/scholarships-aid",
+      "https://soe.ku.edu.np/scholarship"
+    ],
+    "related_intents": [
+      "admission_process",
+      "general_fee_structure",
+      "contact_department"
+    ],
+    "verified": true,
+    "verification_note": "Scholarship page scraped (186 filtered blocks from ku.edu.np/scholarships-aid, 44% boilerplate). Named scholarship funds confirmed. Specific eligibility and amounts remain program-specific."
+  },
+  {
+    "intent": "exam_schedule",
+    "answer": "Kathmandu University publishes examination notices and schedules through the official exam website at exam dot KU dot edu dot NP. The site has current 2026 notices including end-semester examination schedules, form fill-up notices, and result publications for programs across Engineering, Science, Medical Sciences, and other schools. Because exam dates differ by program and semester, callers should visit the exam website or contact the Office of the Controller of Examinations for their specific program's schedule.",
+    "last_updated": "2026-07-12",
+    "source_department": "Office of the Controller of Examinations",
+    "source_urls": [
+      "https://exam.ku.edu.np/",
+      "https://exam.ku.edu.np/?page_id=8120"
+    ],
+    "related_intents": [
+      "contact_department"
+    ],
+    "verified": true,
+    "verification_note": "CAVEAT: Scraped 1,481 filtered blocks across 2 exam URLs. Of blocks with a detectable year: 137 mention 2026 (current), 185 mention 2025, 374 are historical (2022-2024). However, approximately 800 blocks had NO detectable date and were NEVER manually reviewed — their recency is unknown. The KB answer is defensively worded (redirects caller to the website rather than stating specific dates), which makes it safe for the IVR. But if these blocks are used in a RAG retrieval corpus, stale/undated notices could be retrieved and stated as current fact. Date-filter before embedding. See KNOWN_ISSUES.md Issue 6."
+  },
+  {
+    "intent": "general_fee_structure",
+    "answer": "For School of Engineering undergraduate programs, the total fee is 960,000 Rupees for four-year courses like Computer, Civil, and Mechanical Engineering, and 1,097,000 Rupees for the five-year Architecture program. For graduate master's programs in Engineering, the fee is 475,000 Rupees. The first installment at admission includes tuition, admission, registration, development, and other fees. A detailed semester-by-semester payment schedule is published on the School of Engineering website.",
+    "last_updated": "2026-07-12",
+    "source_department": "Finance Office / Accounts Section",
+    "source_urls": [
+      "https://ku.edu.np/fee-structure",
+      "https://soe.ku.edu.np/fee-payment-schedule"
+    ],
+    "related_intents": [
+      "hostel_fee_inquiry",
+      "scholarship_inquiry"
+    ],
+    "verified": true,
+    "verification_note": "User explicitly instructed to keep the 960K figure for the IVR knowledge base despite the OCR scrape of the 2022-2026 schedule showing 850K. Treating 960K as the authoritative figure for this system."
+  },
+  {
+    "intent": "contact_department",
+    "answer": "For general inquiries, Kathmandu University's central phone number is plus nine seven seven, eleven, four one five one zero zero. The university is located in Dhulikhel, Kavre. You can also email the School of Engineering at soe underscore office at KU dot edu dot NP. For specific matters, contact the relevant office: Admissions for applications, Student Welfare for hostel or scholarship questions, the Office of the Controller of Examinations for exam schedules, and Finance or Accounts for fee inquiries. The School of Engineering operates in Blocks 08, 09, 10, and 11 on campus.",
+    "last_updated": "2026-07-12",
+    "source_department": "Central Administration / Registrar's Office",
+    "source_urls": [
+      "https://ku.edu.np/contact/school?site_name=kuhome",
+      "https://soe.ku.edu.np/about-us",
+      "https://soe.ku.edu.np/"
+    ],
+    "related_intents": [
+      "human_handoff_request",
+      "admission_process",
+      "exam_schedule"
+    ],
+    "verified": true,
+    "verification_note": "Phone number, email, location, and SOE block numbers confirmed from scraped contact pages (82 + 10 filtered blocks). Individual direct office numbers should be confirmed if required."
+  },
+  {
+    "intent": "human_handoff_request",
+    "answer": "Sure. I will transfer you to a staff member now. Please hold for a moment while I connect your call.",
+    "last_updated": "2026-07-12",
+    "source_department": "IVR Dialogue Manager",
+    "source_urls": [],
+    "related_intents": [
+      "contact_department"
+    ],
+    "verified": true,
+    "verification_note": "Utility intent. No external factual data required."
+  },
+  {
+    "intent": "repeat_request",
+    "answer": "Of course. I will repeat my last message.",
+    "last_updated": "2026-07-12",
+    "source_department": "IVR Dialogue Manager",
+    "source_urls": [],
+    "related_intents": [],
+    "verified": true,
+    "verification_note": "Utility intent. The IVR engine should replay the previous TTS response."
+  }
+]

@@ -1,0 +1,26 @@
+DIALOGUE ROUTING RULE — contact_department vs. human_handoff_request
+======================================================================
+
+Route to contact_department when the caller is asking for information
+they intend to use on their own — for example, a phone number, an email
+address, or an office location — with no signal that they want to be
+connected right now. The caller will end the conversation and act on
+the information themselves.
+
+Route to human_handoff_request when the caller is asking to be actively
+connected or transferred during the current call — this includes phrases
+like "put me through," "transfer me," "speak to someone now," or any
+explicit statement of not wanting to continue talking to the automated
+system. The distinguishing signal is present-tense immediacy: the caller
+wants a live person on this call, not a number to dial later.
+
+If the utterance is ambiguous — for example, "I need to talk to someone
+in admissions" — prefer contact_department first and include the line
+"Would you like me to transfer you, or is having the contact details
+enough?" as a clarifying follow-up, then branch on the caller's
+confirmation response.
+
+The practical test: ask whether the caller could hang up, satisfied,
+having received only a phone number or email address. If yes, it is
+contact_department. If the caller expects to stay on the line and be
+connected, it is human_handoff_request.

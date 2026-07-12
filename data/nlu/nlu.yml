@@ -1,0 +1,318 @@
+version: "3.1"
+
+nlu:
+
+# ─────────────────────────────────────────────
+# CONTENT INTENT 1 — hostel_fee_inquiry
+# ─────────────────────────────────────────────
+- intent: hostel_fee_inquiry
+  examples: |
+    - What is the hostel fee?
+    - How much does the hostel cost per semester?
+    - Could you tell me the fee structure for hostel accommodation?
+    - What are the current charges for staying in the KU hostel?
+    - I would like to know the accommodation fees for this academic year.
+    - how much for the hostel
+    - what's the dorm cost
+    - hostel charges per month?
+    - how much do I pay for accommodation
+    - what's the fee if I want to stay on campus
+    - hostel fee?
+    - cost of staying there
+    - accommodation charges?
+    - dorm fees
+    - how much to live in hostel
+    - um yeah I wanted to ask about, like, how much the hostel costs per semester
+    - so uh I'm a new student and I was wondering what the hostel fees would be for me
+    - what are the hostel fees, I mean the total amount I'd have to pay
+    - residence charges KU
+    - what does it cost to stay at the university hostel
+
+# ─────────────────────────────────────────────
+# CONTENT INTENT 2 — hostel_availability
+# ─────────────────────────────────────────────
+- intent: hostel_availability
+  examples: |
+    - Are there any hostel rooms available right now?
+    - I would like to inquire about room availability in the hostel.
+    - Could you confirm whether accommodation is available for new students?
+    - What is the current capacity of the KU hostel?
+    - How do I book a room in the hostel?
+    - is there space in the hostel
+    - any rooms available
+    - can I still get a hostel room
+    - is hostel full
+    - how do I reserve a dorm room
+    - hostel availability?
+    - any beds left
+    - room available?
+    - can I book now
+    - dorm spots open
+    - uh so I wanted to know if there's still space in the hostel or if it's all full already
+    - yeah I'm trying to find out if I can get a hostel room, like is there still availability
+    - I mean, is it possible to get accommodation at this point in the semester
+    - hostel booking open
+    - how many students can stay in the hostel
+
+# ─────────────────────────────────────────────
+# CONTENT INTENT 3 — admission_process
+# ─────────────────────────────────────────────
+- intent: admission_process
+  examples: |
+    - How do I apply to Kathmandu University?
+    - What is the admission process for undergraduate programs?
+    - Could you walk me through the steps required to apply for admission?
+    - What documents are needed for the KU admission application?
+    - What forms do I need to fill out to get admitted?
+    - how to apply to KU
+    - what's the process for admission
+    - steps to apply
+    - how does admission work here
+    - what do I need to apply
+    - admission steps?
+    - how to get in
+    - application process?
+    - what forms for admission
+    - how to enroll
+    - um so I'm trying to figure out, like, what are all the steps I need to follow to apply for admission to KU
+    - yeah uh I wanted to know how the whole admission thing works, like what I have to do
+    - so what's the procedure, I mean how do new students actually get admitted
+    - apply KU undergraduate
+    - what is required for KU application
+
+# ─────────────────────────────────────────────
+# CONTENT INTENT 4 — admission_deadline
+# ─────────────────────────────────────────────
+- intent: admission_deadline
+  examples: |
+    - What is the last date to submit the admission application?
+    - When does the application window close for this academic year?
+    - Could you tell me the deadline for submitting admission forms?
+    - Is there a cutoff date for late applications?
+    - What happens if I miss the admission deadline?
+    - when's the deadline to apply
+    - last date for admission
+    - when does admission close
+    - can I apply late
+    - is it too late to apply
+    - deadline?
+    - last day to apply
+    - application closing date
+    - admission cutoff
+    - still time to apply
+    - uh I was wondering, like, if I've already missed the deadline or if there's still time to submit my application
+    - so when exactly is the last date, I mean I want to make sure I don't miss the deadline
+    - yeah um what's the cutoff for this semester's admissions
+    - late application KU
+    - what is the admission form submission deadline
+
+# ─────────────────────────────────────────────
+# CONTENT INTENT 5 — scholarship_inquiry
+# ─────────────────────────────────────────────
+- intent: scholarship_inquiry
+  examples: |
+    - What scholarships are available at Kathmandu University?
+    - Am I eligible for any financial aid or scholarship programs?
+    - Could you explain the scholarship criteria for new students?
+    - How do I apply for a scholarship at KU?
+    - What is the scholarship amount offered to meritorious students?
+    - any scholarships available
+    - how to get financial aid
+    - scholarship for poor students
+    - do I qualify for a scholarship
+    - KU scholarship details
+    - scholarship?
+    - any financial help
+    - aid available?
+    - scholarship criteria
+    - merit scholarship
+    - um so I really need financial help and I was wondering, like, what kind of scholarships KU offers and whether I'd qualify
+    - yeah I wanted to ask if there's any way to get my fees reduced, like a scholarship or something
+    - uh can you tell me about the scholarship programs and how much they cover
+    - full scholarship KU
+    - what financial assistance does KU provide to students
+
+# ─────────────────────────────────────────────
+# CONTENT INTENT 6 — exam_schedule
+# ─────────────────────────────────────────────
+- intent: exam_schedule
+  examples: |
+    - When are the final exams scheduled for this semester?
+    - Could you tell me the examination timetable for the current term?
+    - I would like to know the dates for the upcoming end-semester exams.
+    - Has the exam schedule been released yet?
+    - Are there any changes or postponements to the exam timetable?
+    - when are exams
+    - exam dates this semester
+    - when does exam start
+    - is the timetable out
+    - any exam postponement
+    - exam schedule?
+    - when is my exam
+    - test dates
+    - timetable out
+    - exams postponed
+    - um yeah when exactly are the exams, like has the schedule been announced yet or not
+    - so uh I was trying to find out if the exam timetable has come out and what the dates are
+    - I mean when are the end semester exams, I need to plan my preparation
+    - KU exam timetable
+    - what are the examination dates for this term
+
+# ─────────────────────────────────────────────
+# CONTENT INTENT 7 — contact_department
+# ─────────────────────────────────────────────
+- intent: contact_department
+  examples: |
+    - Can you give me the contact number for the Admissions Office?
+    - What is the phone number for the Student Welfare Office?
+    - I need the email address of the Examination Department.
+    - How can I reach the hostel warden directly?
+    - Which office should I contact about my fee payment?
+    - how to reach admissions office
+    - number for student welfare
+    - contact for exam section
+    - who do I call for fees
+    - how to contact the registrar
+    - admissions phone number?
+    - exam section contact
+    - email for hostel office
+    - warden number
+    - KU office contact
+    - uh so I'm trying to get in touch with someone in the admissions office, like what's their phone number or email
+    - yeah I need to speak to someone specific, like who do I contact about scholarship issues
+    - I mean, can you give me the direct number for the finance or fees department
+    - contact student welfare KU
+    - how do I get in touch with the department handling my program
+
+# ─────────────────────────────────────────────
+# CONTENT INTENT 8 — general_fee_structure
+# ─────────────────────────────────────────────
+- intent: general_fee_structure
+  examples: |
+    - What is the tuition fee for the engineering program?
+    - Can you explain the overall fee structure for undergraduate courses?
+    - How much does it cost to study at Kathmandu University per year?
+    - What are the different fee components I need to pay as a student?
+    - Are there any additional charges beyond the basic tuition fee?
+    - how much is tuition
+    - what are the fees for my course
+    - total cost per semester
+    - fees for engineering program
+    - how much to study at KU
+    - tuition fee?
+    - semester charges
+    - total fees?
+    - program cost
+    - how much per year
+    - um yeah so I just wanted a breakdown of all the fees I'd have to pay, like tuition and any other charges
+    - uh so what's the total cost for one year, including everything
+    - I mean what's the fee structure, I just need to know the overall cost to plan my budget
+    - KU program fees
+    - what is the annual tuition fee at Kathmandu University
+
+# ─────────────────────────────────────────────
+# UTILITY INTENT 9 — fallback_out_of_scope
+# ─────────────────────────────────────────────
+- intent: fallback_out_of_scope
+  examples: |
+    - What is the weather like in Dhulikhel today?
+    - Can you recommend a good restaurant near the campus?
+    - What do you think about the current political situation in Nepal?
+    - Who is the president of the United States?
+    - Can you help me book a flight to Pokhara?
+    - what's the best movie to watch this weekend
+    - tell me a joke
+    - how do I fix my WiFi connection
+    - what is the population of Nepal
+    - does KU have a football team that won recently
+    - translate this sentence to Nepali for me
+    - what's the stock price of Nepal Telecom
+    - who won the cricket match yesterday
+    - what time is it in London right now
+    - can you order food for me
+    - how do Tribhuvan University fees compare to KU
+    - what are the admission requirements at Pokhara University
+    - is KU better than TU for engineering
+    - what is two plus two
+    - what is the meaning of life
+
+# ─────────────────────────────────────────────
+# UTILITY INTENT 10 — human_handoff_request
+# ─────────────────────────────────────────────
+- intent: human_handoff_request
+  examples: |
+    - Can I speak to a real person please?
+    - I would like to be connected to a human representative.
+    - Please transfer me to a staff member.
+    - Can you put me through to someone in the office?
+    - I don't want to talk to a machine, I need a person.
+    - talk to a human
+    - connect me to someone
+    - real person please
+    - transfer me to staff
+    - I want to speak to someone
+    - operator please
+    - get me a person
+    - human please
+    - I need to talk to a real person
+    - connect me to the office
+    - uh yeah this isn't helping, can I just speak to an actual person
+    - I mean no offense but I'd rather talk to a staff member directly
+    - so is there any way to get transferred to someone who can actually help me
+    - stop the bot, human agent
+    - I want to escalate this to a real staff member right now
+
+# ─────────────────────────────────────────────
+# UTILITY INTENT 11 — greeting  (10 examples)
+# ─────────────────────────────────────────────
+- intent: repeat_request
+  examples: |
+    - Can you repeat that?
+    - Please say that again.
+    - I did not hear you clearly.
+    - Could you repeat the last answer?
+    - Say it one more time please.
+    - repeat that
+    - again please
+    - what did you say
+    - can you say it again
+    - I missed that
+    - repeat the information
+    - please repeat your response
+    - one more time
+    - I could not catch that
+    - say the last message again
+    - sorry, can you repeat that answer
+    - uh I missed part of that, can you say it again
+    - can you repeat the fee information
+    - please repeat the deadline
+    - repeat the previous message
+
+- intent: greeting
+  examples: |
+    - Hello
+    - Hi there
+    - Good morning
+    - Good afternoon
+    - Hey
+    - Hi, I have a question
+    - Hello, I need some information
+    - Good evening
+    - Namaste
+    - Greetings
+
+# ─────────────────────────────────────────────
+# UTILITY INTENT 12 — goodbye  (10 examples)
+# ─────────────────────────────────────────────
+- intent: goodbye
+  examples: |
+    - Goodbye
+    - Bye
+    - Thank you, goodbye
+    - Thanks, that's all
+    - That's all I needed, bye
+    - Thank you for your help
+    - Ok thanks bye
+    - Have a good day
+    - That's everything, thank you
+    - Bye bye, thanks

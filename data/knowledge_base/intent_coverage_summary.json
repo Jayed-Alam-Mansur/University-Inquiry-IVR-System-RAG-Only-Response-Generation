@@ -1,0 +1,161 @@
+{
+  "generated_on": "2026-07-12",
+  "project": "Kathmandu University English IVR System",
+  "raw_dataset": {
+    "path": "data/scraped_kb_data.json",
+    "total_records": 682,
+    "successful_http_200_records": 682,
+    "total_raw_text_blocks": 5155,
+    "unique_text_blocks_after_normalized_dedup_check": 3175,
+    "duplicate_block_occurrences": 1980,
+    "approx_raw_size_mb": 780,
+    "source_domains": [
+      "exam.ku.edu.np",
+      "ku.edu.np",
+      "soe.ku.edu.np"
+    ]
+  },
+  "gap_fill_scrape": {
+    "path": "ku_ivr_scrape/data/gap_fill_scrape.json",
+    "total_records": 13,
+    "urls_fetched": 13,
+    "urls_blocked": 0,
+    "urls_errored": 0,
+    "total_raw_text_blocks": 2499,
+    "total_filtered_text_blocks": 1972,
+    "overall_boilerplate_ratio": "21%",
+    "ocr_images_processed": 2,
+    "ocr_total_chars_extracted": 4540,
+    "source_domains": [
+      "ku.edu.np",
+      "soe.ku.edu.np",
+      "exam.ku.edu.np",
+      "cdn.ku.edu.np"
+    ],
+    "excluded_domains": [
+      "soe.pu.edu.np (Pokhara University — confirmed trap)",
+      "shiksha.com",
+      "collegenp.com"
+    ]
+  },
+  "gap_fill_category_distribution": [
+    {
+      "category": "admission_process",
+      "urls_scraped": 2,
+      "raw_blocks": 213,
+      "filtered_blocks": 105,
+      "boilerplate_ratio": "51%",
+      "coverage_note": "Strong coverage from ku.edu.np/admission (99 blocks) and soe.ku.edu.np/admission (6 blocks)."
+    },
+    {
+      "category": "admission_deadline",
+      "urls_scraped": 2,
+      "raw_blocks": 57,
+      "filtered_blocks": 14,
+      "boilerplate_ratio": "75%",
+      "coverage_note": "High boilerplate. No universal deadline found — deadlines are program-specific."
+    },
+    {
+      "category": "scholarship_inquiry",
+      "urls_scraped": 2,
+      "raw_blocks": 359,
+      "filtered_blocks": 191,
+      "boilerplate_ratio": "47%",
+      "coverage_note": "Rich content from ku.edu.np/scholarships-aid (186 blocks). Named scholarship funds confirmed."
+    },
+    {
+      "category": "hostel_availability",
+      "urls_scraped": 1,
+      "raw_blocks": 176,
+      "filtered_blocks": 89,
+      "boilerplate_ratio": "49%",
+      "coverage_note": "Good coverage — hostel types, facilities, and priority policy confirmed."
+    },
+    {
+      "category": "exam_schedule",
+      "urls_scraped": 2,
+      "raw_blocks": 1546,
+      "filtered_blocks": 1481,
+      "boilerplate_ratio": "4%",
+      "coverage_note": "Strongest category. 137 blocks explicitly mention 2026. Includes schedule notices, form fill-ups, and results."
+    },
+    {
+      "category": "contact_department",
+      "urls_scraped": 2,
+      "raw_blocks": 176,
+      "filtered_blocks": 92,
+      "boilerplate_ratio": "48%",
+      "coverage_note": "Phone, email, location, and SOE department list confirmed."
+    },
+    {
+      "category": "general_fee_structure",
+      "urls_scraped": 2,
+      "raw_blocks": "N/A (image OCR)",
+      "filtered_blocks": "N/A (image OCR)",
+      "ocr_chars_extracted": 4540,
+      "boilerplate_ratio": "N/A",
+      "coverage_note": "Fee payment schedule images OCR'd. 2022-2026 batch installment breakdown extracted. 960K total confirmed by user."
+    }
+  ],
+  "scraped_category_distribution": [
+    {
+      "category": "exam_schedule",
+      "pages": 624,
+      "raw_text_blocks": 1221,
+      "coverage_note": "Strong coverage of exam notices and schedule records."
+    },
+    {
+      "category": "admission_process",
+      "pages": 40,
+      "raw_text_blocks": 3184,
+      "coverage_note": "Strong admission coverage, but repeated navigation text should be ignored by the IVR."
+    },
+    {
+      "category": "admission_deadline",
+      "pages": 9,
+      "raw_text_blocks": 188,
+      "coverage_note": "Partial coverage. Program-specific deadlines should be verified from the portal."
+    },
+    {
+      "category": "hostel_availability",
+      "pages": 9,
+      "raw_text_blocks": 562,
+      "coverage_note": "Good general hostel information. Live availability should be confirmed by office staff."
+    }
+  ],
+  "exam_date_recency_analysis": {
+    "total_dated_blocks": 662,
+    "undated_blocks": 801,
+    "year_distribution": {
+      "2022": 62,
+      "2023": 140,
+      "2024": 172,
+      "2025": 185,
+      "2026": 137
+    },
+    "current_year_blocks": 137,
+    "stale_blocks_pre_2025": 374,
+    "conclusion": "137 blocks are confirmed current (2026). Stale historical notices (2022-2024) are mixed in but identifiable."
+  },
+  "final_kb_status": {
+    "path": "data/knowledge_base/kb.json",
+    "total_intents": 10,
+    "verified_entries": 8,
+    "needs_office_confirmation": 2,
+    "confirmation_needed_for": [
+      "hostel_fee_inquiry",
+      "admission_deadline"
+    ],
+    "caveat": "Phase 1 scrape numbers (682 URLs, 5155 blocks, 780 MB) are self-reported from local runs and were not independently verified in-conversation. See KNOWN_ISSUES.md Issue 3."
+  },
+  "nlu_status": {
+    "path": "data/nlu/nlu.yml",
+    "total_intents_in_nlu_file": 14,
+    "breakdown": "8 content + fallback_out_of_scope + human_handoff_request + repeat_request + greeting + goodbye (= 13 in file, 14th is general_fee_structure counted in the 8)",
+    "total_examples": 240,
+    "examples_per_main_intent": 20,
+    "examples_for_greeting": 10,
+    "examples_for_goodbye": 10,
+    "note": "fallback_out_of_scope is present and was NOT dropped — confirmed 2026-07-12"
+  }
+}
